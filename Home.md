@@ -303,7 +303,7 @@ LPC는 3/4 시점 스프라이트고 이 저장소가 이미 `npm run lpc`로 �
 | [#40](https://github.com/kyhsa93/abyss/issues/40) 배포 경계 | 파이프라인의 출력 형태, `data/` 커밋 여부 |
 | ~~[#42](https://github.com/kyhsa93/abyss/issues/42) 슬라이스~~ | **정해졌다** |
 | ~~[#56](https://github.com/kyhsa93/abyss/issues/56) 렌더 방식~~ | **정해졌다** — 아트·라이선스·의존성이 같이 풀렸다 |
-| [#70](https://github.com/kyhsa93/abyss/issues/70) 첫 장면 | 위 둘의 "보고 정한다"가 전부 여기 걸려 있다 |
+| ~~[#70](https://github.com/kyhsa93/abyss/issues/70) 첫 장면~~ | **세웠다** → [첫 장면](첫-장면) |
 | [#63](https://github.com/kyhsa93/abyss/issues/63) 재미 | 슬라이스를 다시 볼 것인가, 무엇을 먼저 만들 것인가 |
 | [#62](https://github.com/kyhsa93/abyss/issues/62) 계승 | 저장소 구조, 첫 커밋 |
 
@@ -370,6 +370,7 @@ LPC는 3/4 시점 스프라이트고 이 저장소가 이미 `npm run lpc`로 �
 | [소리](소리) | [#67](https://github.com/kyhsa93/abyss/issues/67) |
 | [저장소 구조와 모듈 경계](저장소-구조와-모듈-경계) | [#68](https://github.com/kyhsa93/abyss/issues/68) |
 | [빌드와 배포](빌드와-배포) | [#69](https://github.com/kyhsa93/abyss/issues/69) |
+| [첫 장면](첫-장면) | [#70](https://github.com/kyhsa93/abyss/issues/70) |
 | [저장과 진행](저장과-진행) | [#59](https://github.com/kyhsa93/abyss/issues/59) |
 | [성능 예산](성능-예산) | [#60](https://github.com/kyhsa93/abyss/issues/60) |
 | [검사 하니스 설계](검사-하니스-설계) | [#61](https://github.com/kyhsa93/abyss/issues/61) |
