@@ -78,6 +78,16 @@
 
 ---
 
+### 벽 4 — 충실하게 만들면 충실해질 뿐이다
+
+계획서가 28페이지가 됐을 때 세어 보니 **"왜 이걸 플레이하는가"를 다루는 페이지가
+0개**였다. 그리고 옛 아비스가 정확히 그 병으로 죽었다 — *가만히 있어도 92~100%
+승리, 문제는 난이도가 아니라 결정의 부재.*
+
+제안된 슬라이스는 원본에서도 **두세 시간짜리, 버튼 서너 개짜리 구간**이다.
+[재미와 플레이어의 결정](재미와-플레이어의-결정)이 그걸 정면으로 본다. 요약:
+**전투 안에는 결정이 거의 없고 전투 밖에는 있다** — 풀링, 경제, 죽음의 대가.
+
 ## 3. 데이터 전수조사
 
 필요한 데이터를 **출처에 따라 다섯 층**으로 나눈다. 층이 다르면 구하는 방법도,
@@ -282,6 +292,19 @@ LPC는 3/4 시점 스프라이트고 이 저장소가 이미 `npm run lpc`로 �
 
 ---
 
+### 무엇이 풀려야 무엇이 움직이는가
+
+| 이 결정이 | 이것을 막고 있다 |
+| --- | --- |
+| [#40](https://github.com/kyhsa93/abyss/issues/40) 배포 경계 | 파이프라인의 출력 형태, `data/` 커밋 여부 |
+| [#42](https://github.com/kyhsa93/abyss/issues/42) 슬라이스 | 거의 전부. 데이터 양, 아트 양, 마일스톤 |
+| [#56](https://github.com/kyhsa93/abyss/issues/56) 렌더 방식 | 아트 방향, **라이선스**, three.js 의존, 성능 예산 |
+| [#63](https://github.com/kyhsa93/abyss/issues/63) 재미 | 슬라이스를 다시 볼 것인가, 무엇을 먼저 만들 것인가 |
+| [#62](https://github.com/kyhsa93/abyss/issues/62) 계승 | 저장소 구조, 첫 커밋 |
+
+[#41](https://github.com/kyhsa93/abyss/issues/41)(버전)은 아무것도 막지 않는다 —
+저레벨 슬라이스에서 값이 싸다는 것이 그 페이지의 결론이다.
+
 ## 6. 마일스톤 (초안)
 
 | # | 이름 | 끝났다고 말할 수 있는 조건 |
@@ -309,6 +332,7 @@ LPC는 3/4 시점 스프라이트고 이 저장소가 이미 `npm run lpc`로 �
 | [클라이언트 읽기](클라이언트-읽기) | [#40](https://github.com/kyhsa93/abyss/issues/40) |
 | [3.3.5a와 1.12 사이](3.3.5a와-1.12-사이) | [#41](https://github.com/kyhsa93/abyss/issues/41) |
 | [수직 슬라이스](수직-슬라이스) | [#42](https://github.com/kyhsa93/abyss/issues/42) |
+| [재미와 플레이어의 결정](재미와-플레이어의-결정) | [#63](https://github.com/kyhsa93/abyss/issues/63) |
 
 **데이터 전수조사**
 
@@ -325,6 +349,9 @@ LPC는 3/4 시점 스프라이트고 이 저장소가 이미 `npm run lpc`로 �
 | [데이터: NPC 행동](데이터-NPC-행동) | [#51](https://github.com/kyhsa93/abyss/issues/51) |
 | [데이터: 캐릭터 생성과 성장 곡선](데이터-캐릭터-생성과-성장-곡선) | [#52](https://github.com/kyhsa93/abyss/issues/52) |
 | [데이터: 좌표계와 단위](데이터-좌표계와-단위) | [#53](https://github.com/kyhsa93/abyss/issues/53) |
+| [데이터: 경제와 상점](데이터-경제와-상점) | [#64](https://github.com/kyhsa93/abyss/issues/64) |
+| [데이터: 대화와 조건](데이터-대화와-조건) | [#65](https://github.com/kyhsa93/abyss/issues/65) |
+| [데이터: 세계의 변화](데이터-세계의-변화) | [#66](https://github.com/kyhsa93/abyss/issues/66) |
 
 **만드는 것**
 
@@ -335,6 +362,9 @@ LPC는 3/4 시점 스프라이트고 이 저장소가 이미 `npm run lpc`로 �
 | [렌더 방식 선택](렌더-방식-선택) | [#56](https://github.com/kyhsa93/abyss/issues/56) |
 | [아트 방향](아트-방향) | [#57](https://github.com/kyhsa93/abyss/issues/57) |
 | [UI와 조작](UI와-조작) | [#58](https://github.com/kyhsa93/abyss/issues/58) |
+| [소리](소리) | [#67](https://github.com/kyhsa93/abyss/issues/67) |
+| [저장소 구조와 모듈 경계](저장소-구조와-모듈-경계) | [#68](https://github.com/kyhsa93/abyss/issues/68) |
+| [빌드와 배포](빌드와-배포) | [#69](https://github.com/kyhsa93/abyss/issues/69) |
 | [저장과 진행](저장과-진행) | [#59](https://github.com/kyhsa93/abyss/issues/59) |
 | [성능 예산](성능-예산) | [#60](https://github.com/kyhsa93/abyss/issues/60) |
 | [검사 하니스 설계](검사-하니스-설계) | [#61](https://github.com/kyhsa93/abyss/issues/61) |
