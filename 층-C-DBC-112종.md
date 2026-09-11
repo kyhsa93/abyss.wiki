@@ -87,9 +87,10 @@
 | `PowerDisplay.dbc` | 특수 자원 표시 | ✗ | ✗ |
 | `NamesProfanity.dbc` / `NamesReserved.dbc` | 이름 금칙어 | ✗ | ✗ |
 
-**`SkillLineAbility.dbc` 가 이 묶음의 핵심이다.** "레벨 4 전사가 배울 수 있는
-주문"이 이 표에서만 나온다. 훈련사(`trainer_spell`)와 함께
-[캐릭터 생성과 성장 곡선](데이터-캐릭터-생성과-성장-곡선)에서 다룬다.
+**`SkillLineAbility.dbc` 에 대해서는 초안이 과장했다.** "레벨 4 전사가 배울 수
+있는 주문"이 이 표에서만 나온다고 썼는데, 세어 보니 **제안된 슬라이스에서는
+훈련사 데이터(`trainer_spell`)가 거의 다 덮고 남는 구멍이 다섯 줄이다.**
+[클라이언트가 정말 필요한가](클라이언트가-정말-필요한가) 2절 참조.
 
 ## 성장 보간표 — gt* (12)
 
@@ -197,14 +198,15 @@
 | **그중 예술을 가리키는 것** | 8 (`*DisplayInfo`, `CreatureModelData`, `SpellVisual`, `SoundEntries`, `GameObjectArtKit`, `Movie`·`Cinematic*`) |
 | 이미 아제로스코어 SQL에 채워져 있다 | 12 |
 
-**○ 30개 중 12개가 이미 SQL에 있다.** 남는 것은 18개쯤이고, 그중 게임이 서기
-위해 반드시 있어야 하는 것은 `Spell.dbc`, `SpellDuration/Range/Radius/CastTimes`,
-`ChrClasses`, `ChrRaces`, `SkillLineAbility`, `CreatureType`, `Faction`,
-`AreaTable`, `Map`, `Lock` 정도다.
+**○ 30개 중 12개가 이미 SQL에 있다.** 남는 18개를 한 줄씩 따져 본 결과가
+[클라이언트가 정말 필요한가](클라이언트가-정말-필요한가)이고, 결론은
+**진짜로 대체물이 없는 것은 `Spell.dbc` 의 값 하나뿐**이라는 것이다.
+`ChrClasses`/`ChrRaces` 는 10×10이라 손으로 쓰고, `SkillLineAbility` 는 다섯 줄이
+남고, `FactionTemplate` 과 gt* 는 이미 SQL에 있고, `AreaTable`/`Map` 은 슬라이스가
+지역 하나면 이름 하나다.
 
-**이것이 [배포 경계](저작권과-배포-경계)가 말한 "약한 고리"의 크기다.** 열몇
-개의 표. 우리 슬라이스에 한정하면 행 수는 훨씬 작다. 이 표들을 우리 데이터로
-어떻게 대체하는지가 그 페이지의 미해결 항목이다.
+**즉 [배포 경계](저작권과-배포-경계)가 말한 "약한 고리"는 열몇 개의 표가 아니라
+주문 표 하나다.**
 
 ## 아직 답이 없는 것
 
