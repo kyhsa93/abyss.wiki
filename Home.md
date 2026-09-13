@@ -385,6 +385,7 @@ LPC는 3/4 시점 스프라이트고 이 저장소가 이미 `npm run lpc`로 �
 | [저장과 진행](저장과-진행) | [#59](https://github.com/kyhsa93/abyss/issues/59) |
 | [성능 예산](성능-예산) | [#60](https://github.com/kyhsa93/abyss/issues/60) |
 | [검사 하니스 설계](검사-하니스-설계) | [#61](https://github.com/kyhsa93/abyss/issues/61) |
+| [실내와 바깥](실내와-바깥) | [#130](https://github.com/kyhsa93/abyss/issues/130)~[#133](https://github.com/kyhsa93/abyss/issues/133) |
 | [옛 아비스에서 계승할 것](옛-아비스에서-계승할-것) | [#62](https://github.com/kyhsa93/abyss/issues/62) |
 
 **돌려 본 것**
