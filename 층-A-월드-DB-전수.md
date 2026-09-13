@@ -1,5 +1,14 @@
 # 층 A — 월드 DB 전수
 
+> **2026-09-13 기준**: 1절이 지목한 *"있는데 안 읽는 필드"* 목록이
+> 전부 닫혔다 — `MCLY`/`MCAL`(지면 칠), `MODF` 회전, `MDDF` 크기, 그리고
+> 마지막까지 남았던 `holes`(동굴 입구) 까지. 그 사이에 새로 읽기 시작한 표:
+> `gameobject`(1,365개), `creature_template_spell`, `smart_scripts`,
+> `conditions`, `creature_formations`, `pool_*`, `spell_threat`,
+> `player_class_stats`, `player_race_stats`, `npc_vendor`, `trainer_spell`,
+> `item_template`, `game_graveyard`, `game_weather`, `areatrigger_involvedrelation`.
+
+
 이슈 [#43](https://github.com/kyhsa93/abyss/issues/43)
 
 `azerothcore-wotlk/data/sql/base/db_world/` 에 mysqldump 형식으로 들어 있는 것.
