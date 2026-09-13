@@ -396,6 +396,7 @@ LPC는 3/4 시점 스프라이트고 이 저장소가 이미 `npm run lpc`로 �
 | [세계가 비어 보인다](세계가-비어-보인다) | [#172](https://github.com/kyhsa93/abyss/issues/172)~[#180](https://github.com/kyhsa93/abyss/issues/180) |
 | [원작의 창](원작의-창) | [#181](https://github.com/kyhsa93/abyss/issues/181)~[#184](https://github.com/kyhsa93/abyss/issues/184) |
 | [처음 만드는 화면](처음-만드는-화면) | [#185](https://github.com/kyhsa93/abyss/issues/185)~[#189](https://github.com/kyhsa93/abyss/issues/189) |
+| **[남은 일](남은-일)** | [#191](https://github.com/kyhsa93/abyss/issues/191)~[#210](https://github.com/kyhsa93/abyss/issues/210) — **안 한 일 전부의 지도** |
 | [옛 아비스에서 계승할 것](옛-아비스에서-계승할-것) | [#62](https://github.com/kyhsa93/abyss/issues/62) |
 
 **돌려 본 것**
