@@ -388,6 +388,7 @@ LPC는 3/4 시점 스프라이트고 이 저장소가 이미 `npm run lpc`로 �
 | [실내와 바깥](실내와-바깥) | [#130](https://github.com/kyhsa93/abyss/issues/130)~[#133](https://github.com/kyhsa93/abyss/issues/133) |
 | [인터페이스의 명세](인터페이스의-명세) | [#134](https://github.com/kyhsa93/abyss/issues/134)~[#137](https://github.com/kyhsa93/abyss/issues/137) |
 | [전화기](전화기) | [#138](https://github.com/kyhsa93/abyss/issues/138)~[#141](https://github.com/kyhsa93/abyss/issues/141) |
+| [지역 하나를 끝낸다는 것](지역-하나를-끝낸다는-것) | [#144](https://github.com/kyhsa93/abyss/issues/144)~[#149](https://github.com/kyhsa93/abyss/issues/149) |
 | [옛 아비스에서 계승할 것](옛-아비스에서-계승할-것) | [#62](https://github.com/kyhsa93/abyss/issues/62) |
 
 **돌려 본 것**
