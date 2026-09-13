@@ -391,6 +391,7 @@ LPC는 3/4 시점 스프라이트고 이 저장소가 이미 `npm run lpc`로 �
 | [지역 하나를 끝낸다는 것](지역-하나를-끝낸다는-것) | [#144](https://github.com/kyhsa93/abyss/issues/144)~[#149](https://github.com/kyhsa93/abyss/issues/149) |
 | [퀘스트를 원본과 대 보다](퀘스트를-원본과-대-보다) | [#150](https://github.com/kyhsa93/abyss/issues/150)~[#154](https://github.com/kyhsa93/abyss/issues/154) |
 | [아이콘](아이콘) | [#155](https://github.com/kyhsa93/abyss/issues/155)~[#158](https://github.com/kyhsa93/abyss/issues/158) |
+| [실내 바닥](실내-바닥) | [#159](https://github.com/kyhsa93/abyss/issues/159)~[#163](https://github.com/kyhsa93/abyss/issues/163) |
 | [옛 아비스에서 계승할 것](옛-아비스에서-계승할-것) | [#62](https://github.com/kyhsa93/abyss/issues/62) |
 
 **돌려 본 것**
