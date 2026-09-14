@@ -398,6 +398,7 @@ LPC는 3/4 시점 스프라이트고 이 저장소가 이미 `npm run lpc`로 �
 | [처음 만드는 화면](처음-만드는-화면) | [#185](https://github.com/kyhsa93/abyss/issues/185)~[#189](https://github.com/kyhsa93/abyss/issues/189) |
 | **[남은 일](남은-일)** | [#191](https://github.com/kyhsa93/abyss/issues/191)~[#210](https://github.com/kyhsa93/abyss/issues/210) — **안 한 일 전부의 지도** |
 | [바닥이 꼭 타일이어야 하나](바닥이-꼭-타일이어야-하나) | [#211](https://github.com/kyhsa93/abyss/issues/211)~[#214](https://github.com/kyhsa93/abyss/issues/214) |
+| [건물을 다시 그린다](건물을-다시-그린다) | [#215](https://github.com/kyhsa93/abyss/issues/215)~[#218](https://github.com/kyhsa93/abyss/issues/218) |
 | [옛 아비스에서 계승할 것](옛-아비스에서-계승할-것) | [#62](https://github.com/kyhsa93/abyss/issues/62) |
 
 **돌려 본 것**
