@@ -133,8 +133,8 @@ NPC 행동이 공짜로 따라온다 — 이 프로젝트에서 그런 것은 �
 ## 7. 아직 답이 없는 것
 
 - SmartAI 해석기에서 **`CALL_TIMED_ACTIONLIST` (2,357행)** 를 어떻게 다루는가.
-  `source_type = 9` 인 13,144행이 전부 이것의 대상이다. 재귀적 구조라 설계가 필요하다.
-- `SMART_EVENT_LINK` (7,378행) — 앞 줄에 이어 붙는 규칙. 해석기의 구조를 정한다.
-- 이벤트 `event_phase_mask` 와 `SET_EVENT_PHASE` — 단계가 있는 NPC. 필요한가.
+  `source_type = 9` 인 13,144행이 전부 이것의 대상이다. 재귀적 구조라 설계가 필요하다. → [#196](https://github.com/kyhsa93/abyss/issues/196)
+- `SMART_EVENT_LINK` (7,378행) — 앞 줄에 이어 붙는 규칙. 해석기의 구조를 정한다. → [#196](https://github.com/kyhsa93/abyss/issues/196)
+- 이벤트 `event_phase_mask` 와 `SET_EVENT_PHASE` — 단계가 있는 NPC. 필요한가. → [#196](https://github.com/kyhsa93/abyss/issues/196)
 - 슬라이스 안에서 실제로 쓰이는 (이벤트, 행동, 대상) 의 목록. 슬라이스를 자른
-  뒤에 다시 센다 — **위 통계는 전체 기준이고, 저레벨 야외는 분포가 다를 수 있다.**
+  뒤에 다시 센다 — **위 통계는 전체 기준이고, 저레벨 야외는 분포가 다를 수 있다.** → [#196](https://github.com/kyhsa93/abyss/issues/196)
