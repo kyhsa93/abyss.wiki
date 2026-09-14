@@ -112,9 +112,21 @@
 `gtRegenMPPerSpt`, `gtOCTRegenMP` — 는 **이미 아제로스코어 SQL 안에 있다**
 ([층 A](층-A-월드-DB-전수) 1절). 클라이언트 없이 얻을 수 있다.
 
-**분노는 예외다.** 전사의 분노는 스탯이 아니라 피해에서 생성되고, 그 공식은
-`Player.cpp`에 있다. 제안된 슬라이스가 전사이므로 **이건 반드시 찾아서 적어야 한다** —
-아직 못 찾았다 (5절).
+**분노는 예외다.** 전사의 분노는 스탯이 아니라 피해에서 생성된다. **찾았다 —
+`Player.cpp` 가 아니라 `Unit.cpp` 였다.**
+
+| 무엇 | 어디 |
+| --- | --- |
+| 분노 생성 | `Unit::RewardRage` (Unit.cpp:16071) |
+| 무기 속도 몫 | `Unit::GetRageWeaponSpeedHitFactor` (Unit.h:923) — `uint32(공격시간/1000 * 3.5)`, 보조무기는 1.75 |
+| 치명타의 두 배 | `Unit::DealDamage` (Unit.cpp:1115) — `weaponSpeedHitFactor *= 2` |
+| 막힘·회피·빗맞음에서도 생성 | `Unit::CalculateMeleeDamage` (Unit.cpp:2074) |
+| 전투 밖 감소 | `Player::Regenerate` (Player.cpp:1935) — `-20 * rate`, 2초 틱, 내부 단위가 10배이므로 **초당 1** |
+
+곡선 `0.0091107836·L² + 3.225598133·L + 4.2652911` 은 이 저장소가 이미 쓰고
+있던 것과 정확히 같았다. **틀린 것은 셋이었다** — 속도 몫이 `uint32` 라 2.9초
+무기는 10.15가 아니라 **10**을 내고, 치명타면 **두 배**이고, 전투 밖 감소가
+초당 2.5가 아니라 **1**이다.
 
 ### 위협 수준
 
@@ -164,7 +176,7 @@
 
 ## 5. 아직 답이 없는 것
 
-- **분노 생성·소모 공식의 정확한 위치.** 제안된 슬라이스가 전사라서 1순위다. → [#202](https://github.com/kyhsa93/abyss/issues/202)
+- ~~**분노 생성·소모 공식의 정확한 위치.**~~ → **`Unit::RewardRage` (Unit.cpp:16071).** 3절. [#202](https://github.com/kyhsa93/abyss/issues/202)
 - ~~**전역 재사용 대기시간**이 어디서 결정되는가~~ → **`Spell::TriggerGlobalCooldown`, Spell.cpp:8971** — 그리고 상수가 아니라 열이다
 - 크리처의 기초 피해가 `creature_classlevelstats` 와 `creature_template` 의
   배수에서 어떻게 나오는지 — [크리처와 스폰](데이터-크리처와-스폰)과 겹친다.
