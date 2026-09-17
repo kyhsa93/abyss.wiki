@@ -399,6 +399,7 @@ LPC는 3/4 시점 스프라이트고 이 저장소가 이미 `npm run lpc`로 �
 | **[남은 일](남은-일)** | [#191](https://github.com/kyhsa93/abyss/issues/191)~[#210](https://github.com/kyhsa93/abyss/issues/210) — **안 한 일 전부의 지도** |
 | [바닥이 꼭 타일이어야 하나](바닥이-꼭-타일이어야-하나) | [#211](https://github.com/kyhsa93/abyss/issues/211)~[#214](https://github.com/kyhsa93/abyss/issues/214) |
 | [건물을 다시 그린다](건물을-다시-그린다) | [#215](https://github.com/kyhsa93/abyss/issues/215)~[#218](https://github.com/kyhsa93/abyss/issues/218) |
+| [건물 구현 규칙](건물-구현-규칙) | [#253](https://github.com/kyhsa93/abyss/issues/253) — 여섯 줄 |
 | [자동 시전과 주문서](자동-시전과-주문서) | [#222](https://github.com/kyhsa93/abyss/issues/222)~[#225](https://github.com/kyhsa93/abyss/issues/225) |
 | [옛 아비스에서 계승할 것](옛-아비스에서-계승할-것) | [#62](https://github.com/kyhsa93/abyss/issues/62) |
 
